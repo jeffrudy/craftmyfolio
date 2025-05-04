@@ -1,0 +1,9 @@
+Django
+pillow
+django-cleanup
+django-allauth
+django-htmx
+gunicorn
+python-decouple
+psycopg2-binary
+whitenoise
